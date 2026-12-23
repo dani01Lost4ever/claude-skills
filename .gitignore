@@ -1,0 +1,4 @@
+# Types the engine generates locally: they list the MCP tools of whoever runs the mod.
+**/.claude-plugin/types/
+**/.claude/
+node_modules/

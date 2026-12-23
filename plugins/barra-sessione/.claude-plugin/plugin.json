@@ -1,0 +1,97 @@
+{
+  "name": "barra-sessione",
+  "version": "0.14.0",
+  "license": "MIT",
+  "description": "Barra sopra il prompt (cruscotto con mascotte, o barra colorata e animata) e bolla dei tuoi messaggi: durata, costo, contesto, limiti, task, branch git, giro in corso. Si gestisce con /barra e /bolla.",
+  "author": {
+    "name": "dani01Lost4ever"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "stile": {
+      "type": "string",
+      "title": "Stile della barra",
+      "description": "cruscotto (pannello scuro con mascotte, contesto, git, limiti e sessione, che prende i colori dallo sfondo scelto con /sfondi) o classica (la barra di riquadri colorati con lo sfondo animato).",
+      "default": "cruscotto",
+      "options": [
+        "cruscotto",
+        "classica"
+      ]
+    },
+    "tema": {
+      "type": "string",
+      "title": "Sfondo fisso (con animazione spenta)",
+      "description": "Sfondo della barra quando l'animazione e' spenta: notte (indaco scuro), aurora (viola), neutro (nessuno).",
+      "default": "notte",
+      "options": [
+        "notte",
+        "aurora",
+        "neutro"
+      ]
+    },
+    "animazione": {
+      "type": "string",
+      "title": "Animazione dello sfondo",
+      "description": "fluido (plasma viola-blu), aurora (onde verdi e viola), pixel (scie luminose da sinistra a destra), matrix (pioggia di caratteri verdi), stelle (cielo che scorre, con comete), fiamme (fuoco che sale) o spenta (sfondo fisso del tema). Mentre Claude lavora accelera (terminale) o la attraversa una scia di luce (app desktop).",
+      "default": "fluido",
+      "options": [
+        "fluido",
+        "aurora",
+        "pixel",
+        "matrix",
+        "stelle",
+        "fiamme",
+        "spenta"
+      ]
+    },
+    "scritte": {
+      "type": "string",
+      "title": "Scritte",
+      "description": "colorate (riquadri pieni) o trasparenti (solo testo, colorato, sopra lo sfondo).",
+      "default": "colorate",
+      "options": [
+        "colorate",
+        "trasparenti"
+      ]
+    },
+    "altezza": {
+      "type": "string",
+      "title": "Altezza della barra",
+      "description": "auto (grande se la sessione ha posto, tre righe quando e' stretta, per esempio con piu' sessioni nella stessa finestra) oppure fissa: 1, 3, 5 o 7 righe. Nel cruscotto 1 e' la riga sola, 3 il pannello ridotto, 5 e 7 quello intero.",
+      "default": "auto",
+      "options": [
+        "auto",
+        "1",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "festa": {
+      "type": "string",
+      "title": "Feste nel cruscotto",
+      "description": "calendario (Natale dal 1° dicembre, Capodanno il 31 e l'1, Befana il 5 e il 6 gennaio, Pasqua dal giovedì santo a Pasquetta: decorazione, cappello alla mascotte e saluto), una festa per tenerla sempre, o no-feste.",
+      "default": "calendario",
+      "options": [
+        "calendario",
+        "natale",
+        "capodanno",
+        "befana",
+        "pasqua",
+        "no-feste"
+      ]
+    },
+    "bolla": {
+      "type": "string",
+      "title": "Bolla dei tuoi messaggi",
+      "description": "info (la bolla dell'app con i suoi controlli, più ora e token stimati), indaco (come la barra) o chat (verde, a destra), disegnate dalla mod e quindi senza i controlli dell'app, oppure normale (quella dell'app e basta).",
+      "default": "info",
+      "options": [
+        "info",
+        "indaco",
+        "chat",
+        "normale"
+      ]
+    }
+  }
+}

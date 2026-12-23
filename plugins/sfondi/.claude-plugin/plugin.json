@@ -1,0 +1,10 @@
+{
+  "name": "sfondi",
+  "version": "0.5.0",
+  "license": "MIT AND Apache-2.0",
+  "description": "Sfondi animati per l'app desktop di Claude: scene disegnate (koi, camino, eclissi, Natale), scene ASCII e venti temi d'esempio, con il pannello /sfondi per sceglierli e regolare il velo dietro al testo.",
+  "author": {
+    "name": "dani01Lost4ever"
+  },
+  "types": "./types/index.d.ts"
+}

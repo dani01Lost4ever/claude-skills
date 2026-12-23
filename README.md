@@ -1,10 +1,23 @@
 # claude-skills
 
-Skills for [Claude Code](https://claude.com/claude-code), packaged as a plugin marketplace.
+Skills and mods for [Claude Code](https://claude.com/claude-code), packaged as a plugin marketplace.
 
 | Plugin | What it does | Where it runs |
 |---|---|---|
 | [`coordinator`](#coordinator) | Splits a piece of work into separate sessions across the repositories of a product, then checks the results | Claude desktop app, Code tab |
+| [`sfondi`](#sfondi) | Animated backgrounds, with a panel to choose them | Claude desktop app |
+| [`barra-sessione`](#barra-sessione) | A bar above the prompt with context, usage limits, git, duration and cost | Claude desktop app and terminal |
+
+Add the marketplace once, then install what you want:
+
+```
+/plugin marketplace add dani01Lost4ever/claude-skills
+/plugin install coordinator@dani-skills
+/plugin install sfondi@dani-skills
+/plugin install barra-sessione@dani-skills
+```
+
+The two mods have an Italian interface and Italian documentation.
 
 ## coordinator
 
@@ -25,15 +38,6 @@ flowchart TD
     C -->|starts once the backend is checked| W[Session: frontend]
     W -->|report + diff| C
     C -->|merge order, open points| U
-```
-
-### Install
-
-In Claude Code:
-
-```
-/plugin marketplace add dani01Lost4ever/claude-skills
-/plugin install coordinator@dani-skills
 ```
 
 The plugin needs the Code tab of the Claude desktop app, because it relies on the app's tools for starting and following sessions. In the terminal it says so and stops.
@@ -90,16 +94,42 @@ The skill only runs when you type it: Claude never starts it on its own.
 
 These rules are instructions to the model, not technical locks. Keep your usual branch protection and permission settings in place.
 
+## sfondi
+
+![Ten animated scenes: Christmas, koi pond, fireplace, black hole, night, Venice lagoon, sakura, rain, northern lights, Earth](docs/sfondi.jpg)
+
+Animated backgrounds behind the conversation. Type `/sfondi` to open the panel, click a preview and it applies at once; the choice stays for your next sessions. "Sfondi" is Italian for "backgrounds".
+
+- Ten scenes of its own: four drawn, six in ASCII.
+- Twenty themes from Anthropic's `theme-examples` plugin, light and dark.
+- An adjustable veil behind the text, to keep it readable.
+
+Details in the [mod's README](plugins/sfondi/README.md) (Italian).
+
+## barra-sessione
+
+A bar above the prompt that shows how the session is going: context used, 5-hour and weekly limits, git branch and last commit, turns, duration and cost. "Barra sessione" means "session bar".
+
+- Two styles: a dashboard with a small mascot, or a coloured bar with an animated background.
+- With `sfondi` installed, the dashboard takes the colours of the background you chose.
+- It dresses up for Christmas, New Year, Epiphany and Easter.
+- It can also change the bubble of your own messages.
+
+Type `/barra` for the settings and `/bolla` for the message bubble. To fill the git section, the mod runs `git branch`, `git status` and `git log` in the session's folder. Details in the [mod's README](plugins/barra-sessione/README.md) (Italian).
+
 ## Repository layout
 
 ```
 .claude-plugin/marketplace.json      the marketplace
-plugins/coordinator/
-  .claude-plugin/plugin.json         the plugin
-  skills/coordinator/SKILL.md        the skill
-  skills/coordinator/cards/          card template and example
+docs/                                images for the READMEs
+plugins/
+  coordinator/                       skill, with card template and example
+  sfondi/                            mod: animated backgrounds
+  barra-sessione/                    mod: session bar
 ```
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except for the files by Anthropic inside `sfondi`: the themes in `hooks/temi-esempio/` are under [Apache 2.0](plugins/sfondi/LICENSE-theme-examples), and `hooks/make-colors.js` is the colour helper Claude Code provides for mods, included unchanged.
+
+This is a personal project, not affiliated with Anthropic.

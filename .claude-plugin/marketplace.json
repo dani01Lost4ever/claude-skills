@@ -1,6 +1,6 @@
 {
   "name": "dani-skills",
-  "description": "Skills for Claude Code: coordinating work across several repositories.",
+  "description": "Skills and mods for Claude Code: work across several repositories, animated backgrounds, a session bar.",
   "owner": {
     "name": "dani01Lost4ever"
   },
@@ -9,6 +9,16 @@
       "name": "coordinator",
       "source": "./plugins/coordinator",
       "description": "Splits a piece of work into separate Claude Code sessions across the repositories of a product, then checks the results."
+    },
+    {
+      "name": "sfondi",
+      "source": "./plugins/sfondi",
+      "description": "Animated backgrounds for the Claude desktop app, with a panel to choose them. Interface in Italian."
+    },
+    {
+      "name": "barra-sessione",
+      "source": "./plugins/barra-sessione",
+      "description": "A bar above the prompt with context, usage limits, git status, duration and cost. Interface in Italian."
     }
   ]
 }
