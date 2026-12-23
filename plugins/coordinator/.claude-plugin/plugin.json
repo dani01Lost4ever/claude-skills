@@ -1,0 +1,8 @@
+{
+  "name": "coordinator",
+  "description": "Splits a piece of work into separate Claude Code sessions across the repositories of a product, then checks the results.",
+  "version": "1.0.0",
+  "author": {
+    "name": "dani01Lost4ever"
+  }
+}

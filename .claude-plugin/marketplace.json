@@ -1,0 +1,14 @@
+{
+  "name": "dani-skills",
+  "description": "Skills for Claude Code: coordinating work across several repositories.",
+  "owner": {
+    "name": "dani01Lost4ever"
+  },
+  "plugins": [
+    {
+      "name": "coordinator",
+      "source": "./plugins/coordinator",
+      "description": "Splits a piece of work into separate Claude Code sessions across the repositories of a product, then checks the results."
+    }
+  ]
+}
