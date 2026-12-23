@@ -99,3 +99,7 @@ plugins/coordinator/
   skills/coordinator/SKILL.md        the skill
   skills/coordinator/cards/          card template and example
 ```
+
+## License
+
+[MIT](LICENSE)
